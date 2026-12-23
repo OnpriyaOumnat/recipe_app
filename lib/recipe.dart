@@ -9,15 +9,15 @@ class Recipe {
 
   static List<Recipe> samples = [
     Recipe(
-      imgUrl: 'assets/images/KhaoSoi.webp',
+      imgUrl: 'assets/images/khao soi.webp',
       title: 'Khao Soi',
     ),
     Recipe(
-      imgUrl: 'assets/images/PadThai.webp',
+      imgUrl: 'assets/images/padthia.webp',
       title: 'Pad Thai',
     ),
     Recipe(
-      imgUrl: 'assets/images/Thaipumpkincurry.webp',
+      imgUrl: 'assets/images/thai pumpkin curry.webp',
       title: 'Thai Pumpkin Curry',
     ),
   ];

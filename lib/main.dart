@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'recipe.dart';
 
 void main() {
   runApp(const MainApp());
@@ -11,8 +12,25 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        appBar: AppBar(title: const Text('Recipe Calculator'), centerTitle: true),
-        body: const SafeArea(child: SizedBox()),
+        appBar: AppBar(
+          title: const Text('Recipe Calculator'),
+          centerTitle: true,
+        ),
+        body: SafeArea(
+          child: ListView.builder(
+            itemCount: Recipe.samples.length,
+            itemBuilder: (context, index) {
+              return Card(
+                child: Column(
+                  children: [
+                    Image.asset(Recipe.samples[index].imgUrl),
+                    Text(Recipe.samples[index].imgUrl),
+                  ],
+                ),
+              );
+            },
+          ),
+        ),
       ),
     );
   }
